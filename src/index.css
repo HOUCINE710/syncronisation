@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    @apply bg-slate-50 font-sans text-slate-900;
+  }
+}
+
+/* Custom Scrollbar for Logs */
+.log-area::-webkit-scrollbar {
+  width: 6px;
+}
+.log-area::-webkit-scrollbar-track {
+  @apply bg-slate-100;
+}
+.log-area::-webkit-scrollbar-thumb {
+  @apply bg-slate-300 rounded-full;
+}

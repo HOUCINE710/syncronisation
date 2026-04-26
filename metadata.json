@@ -1,0 +1,6 @@
+{
+  "name": "Lamport Clock Sync Simulator",
+  "description": "An interactive tool to visualize logical clock synchronization in distributed systems using Lamport's rules.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
